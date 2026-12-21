@@ -1,0 +1,8 @@
+
+X:\Users\Default\AppData\Local\Temp\1.1.1.1>dir "X:\Users\Default\Desktop\╨Э╨╛╨▓╨░╤П ╨┐╨░╨┐╨║╨░ 1" 
+ Том в устройстве X имеет метку Boot
+ Серийный номер тома: D60A-0DC2
+
+ Содержимое папки X:\Users\Default\Desktop
+
+Файл не найден

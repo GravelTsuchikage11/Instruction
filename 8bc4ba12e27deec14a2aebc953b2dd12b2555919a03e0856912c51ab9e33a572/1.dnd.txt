@@ -1,0 +1,39 @@
+.dnd:        1.dnd
+Repository:  GravelTsuchikage11/Instruction
+Destination: 8bc4ba12e27deec14a2aebc953b2dd12b2555919a03e0856912c51ab9e33a572/1
+Entries: 1
+Files: 31, total 64 053 bytes
+
+1\Desktop\Admin_Login.lnk  (1 172)  OK
+1\Desktop\MonitorOff.lnk  (919)  OK
+1\Desktop\Перезагрузить ярлыки.lnk  (1 209)  OK
+1\Desktop\Новая папка 1\Disable_Prevent_Device_Encryption.cmd  (2 516)  OK
+1\Desktop\Новая папка 1\Disable_Services.cmd  (3 393)  OK
+1\Desktop\Новая папка 1\Disable_UAC.cmd  (2 713)  OK
+1\Desktop\Новая папка 1\Disable_WinDefender.cmd  (9 405)  OK
+1\Desktop\Новая папка 1\Enable_UAC.cmd  (2 713)  OK
+1\Desktop\Новая папка 1\Enable_WinDefender.cmd  (6 894)  OK
+1\Desktop\Новая папка 1\readme.txt  (734)  OK
+1\Desktop\Новая папка 1\sfc_scannow.cmd  (1 960)  OK
+1\Desktop\Новая папка 1\DiskPart_Scripts\BIOS_no_WindowsRE_Partition.dps  (207)  OK
+1\Desktop\Новая папка 1\DiskPart_Scripts\BIOS_with_WindowsRE_Partition.dps  (321)  OK
+1\Desktop\Новая папка 1\DiskPart_Scripts\List_Disk.dps  (9)  OK
+1\Desktop\Новая папка 1\DiskPart_Scripts\readme.txt  (2 609)  OK
+1\Desktop\Новая папка 1\DiskPart_Scripts\UEFI_only_Boot_partition.dps  (644)  OK
+1\Desktop\Новая папка 1\DiskPart_Scripts\UEFI_with_WinRE_ang_Boot_partition.dps  (884)  OK
+1\Desktop\Новая папка 1\DiskPart_Scripts\UEFI_with_WinRE_Boot_and_Recovery_partition.dps  (1 302)  OK
+1\Desktop\Новая папка 1\Windows 10\Disable_Outlook_New.cmd  (2 936)  OK
+1\Desktop\Новая папка 1\Windows 10\readme.txt  (111)  OK
+1\Desktop\Новая папка 1\Windows 11\Disable_Install_OneDrive_25h2.cmd  (2 504)  OK
+1\Desktop\Новая папка 1\Windows 11\Disable_Install_OneDrive_26h1.cmd  (2 625)  OK
+1\Desktop\Новая папка 1\Windows 11\Disable_Outlook_New.cmd  (2 882)  OK
+1\Desktop\Новая папка 1\Windows 11\readme.txt  (404)  OK
+1\Desktop\Новая папка 1\Windows 11\Remove-Edge.cmd  (2 343)  OK
+1\Desktop\Новая папка 1\Windows 11\Remove-EdgeBrowser.cmd  (2 350)  OK
+1\Desktop\Новая папка 1\Windows 11\Remove-EdgeWebView.cmd  (2 350)  OK
+1\Desktop\Новая папка 1\Удаление Appx приложений\readme.txt  (391)  OK
+1\Desktop\Новая папка 1\Удаление Appx приложений\RemoveAppx.cmd  (2 822)  OK
+1\Desktop\WiFi.LNK  (1 775)  OK
+1\Desktop\Archivarius 3000.lnk  (956)  OK
+
+Uploaded: 31, failed: 0
